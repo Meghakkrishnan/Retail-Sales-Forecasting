@@ -36,6 +36,20 @@ The data was cleaned and prepared for Machine Learning. Date-related features we
 
 Machine Learning techniques were applied to predict the sales value based on the available features. The model was evaluated using appropriate regression evaluation metrics.
 
+## Model Evaluation
+
+| Model | Test Accuracy | MAE | RMSE |
+|---|---:|---:|---:|
+| Random Forest | 97.01% | 398.86 | 671.80 |
+| XGBoost | 96.03% | 516.50 | 774.43 |
+| Decision Tree | 94.32% | 568.92 | 925.94 |
+| Linear Regression | 90.07% | 865.01 | 1224.56 |
+| KNN | 83.80% | 1034.31 | 1564.48 |
+
+## Best Model
+
+Random Forest performed the best among the models tested, achieving a test accuracy of 97.01% with the lowest MAE and RMSE.
+
 ## Data Visualization
 
 Excel was used to create visualizations and analyze sales trends and patterns.
